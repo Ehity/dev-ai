@@ -3,6 +3,7 @@
 [![CI](https://github.com/Ehity/dev-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Ehity/dev-ai/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Version: 0.3.0](https://img.shields.io/badge/version-0.3.0-blue.svg)](CHANGELOG.md)
 
 AI-powered CLI assistant for developers.
 
@@ -96,6 +97,7 @@ dev-ai --help
 pip install -e ".[dev]"
 
 ruff check dev_ai tests       # lint
+mypy                          # type check
 python -m compileall dev_ai   # compile
 python -m pytest              # tests (CI runs these on every push)
 ```
