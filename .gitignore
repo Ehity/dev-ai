@@ -25,3 +25,4 @@ dev-ai_export_*.txt
 # Test artifacts generated during test runs
 tests/test_sample.py
 tests/test_sample.py.bak
+.pytest_cache/
