@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: dev-ai GitHub Discussions
+    url: https://github.com/Ehity/dev-ai/discussions
+    about: Ask questions and share ideas in the community discussions.
+  - name: Report a security issue
+    url: https://github.com/Ehity/dev-ai/security/advisories/new
+    about: Please report security vulnerabilities through GitHub Security Advisories.
