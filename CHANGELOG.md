@@ -29,11 +29,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `.github/ISSUE_TEMPLATE/bug_report.yml` — bug report template.
 - `.github/ISSUE_TEMPLATE/feature_request.yml` — feature request template.
 - `CODEOWNERS` — automatic reviewer assignment.
+- `AUTHORS.md` — project maintainers and contributors.
+- `.github/ISSUE_TEMPLATE/config.yml` — issue template configuration.
+- `.pre-commit-config.yaml` — pre-commit hooks (ruff, pytest).
+- `.github/workflows/release.yml` — publish to PyPI on release.
+- `.mypy.ini` — static type checking configuration.
 
 ### Changed
 - CI now lints `dev_ai` and `tests` and runs `pytest` on every push.
 - `pip install -e ".[dev]"` installs the extra test/lint dependencies.
 - Unit tests for the shared helpers in `dev_ai/commands/_common.py`.
+- Package version bumped to `0.3.0`.
 
 ## [0.3.0] - 2026-10-18
 
